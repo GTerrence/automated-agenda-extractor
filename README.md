@@ -5,7 +5,7 @@
 ### 🚀 Executive Summary
 This project is an **Automated ETL (Extract, Transform, Load) Pipeline** engineered to bridge the gap between a legacy ASP.NET infrastructure and modern data analysis workflows.
 
-The target organization relied on a monolithic web portal (circa 2010s) with **no API access**, locking critical operational data inside unstructured HTML tables. This tool autonomously navigates the legacy pagination logic, extracts the data, normalizes it, and delivers a structured **Excel Dashboard** for administrative staff.
+The target organization relied on a monolithic web portal (circa 2010s) with **no API access**, locking critical operational data inside unstructured HTML tables. This tool autonomously navigates the legacy pagination logic, extracts the data, normalizes it, and delivers a csv file that can be used in administrative staff's **Excel Dashboard** (which is not published here).
 
 **Impact:** Reduced manual data entry time by **100%**.
 **Deployment:** Google Colab (Serverless / Zero-Setup).
@@ -36,10 +36,9 @@ The source HTML contained inconsistent date formats (e.g., "12th Jan" vs "Jan 12
 
 ### 🛠️ Tech Stack
 
-* **Extraction:** `Python` (Requests / BeautifulSoup)
-* **Transformation:** `Pandas` (DataFrames, Pivot Tables)
+* **Extraction:** `Python` (Scrapy)
 * **Delivery:** `Google Colab` (Jupyter Environment)
-* **Output:** `.csv` (Excel) with auto-filters applied.
+* **Output:** `.csv`
 
 ---
 
@@ -54,6 +53,5 @@ The source HTML contained inconsistent date formats (e.g., "12th Jan" vs "Jan 12
 
 ### ⚠️ Privacy & Ethics Note
 To respect the privacy and server load of the original organization:
-1.  **Anonymization:** The specific target URL and sensitive headers have been replaced with environment variables/placeholders in this public repository.
+1.  **Anonymization:** The specific target URL and sensitive headers have been replaced with variable input in this public repository.
 2.  **Rate Limiting:** The scraper includes a polite delay (`time.sleep`) between requests to prevent overwhelming the legacy server.
-
