@@ -39,18 +39,16 @@ The source HTML contained inconsistent date formats (e.g., "12th Jan" vs "Jan 12
 * **Extraction:** `Python` (Requests / BeautifulSoup)
 * **Transformation:** `Pandas` (DataFrames, Pivot Tables)
 * **Delivery:** `Google Colab` (Jupyter Environment)
-* **Output:** `.xlsx` (Excel) with auto-filters applied.
+* **Output:** `.csv` (Excel) with auto-filters applied.
 
 ---
 
 ### 📖 Usage Instructions (For Admins)
 
 1.  Click the **"Open in Colab"** badge at the top of this README.
-2.  In the notebook, find the cell labeled **"User Configuration"**.
-3.  Enter the Target URL (if changed) or leave as default.
-4.  Go to **Runtime** > **Run all**.
-5.  Wait for the process to finish (approx. 30 seconds).
-6.  The `agenda_export.xlsx` file will automatically download to your machine.
+2.  Go to **Runtime** > **Run all**.
+3.  Wait for the process to finish (approx. 30 seconds).
+4.  The `SAPA_{datetime}.csv` file will automatically download to your machine.
 
 ---
 
@@ -59,8 +57,3 @@ To respect the privacy and server load of the original organization:
 1.  **Anonymization:** The specific target URL and sensitive headers have been replaced with environment variables/placeholders in this public repository.
 2.  **Rate Limiting:** The scraper includes a polite delay (`time.sleep`) between requests to prevent overwhelming the legacy server.
 
----
-
-### 👨‍💻 Author
-**[Your Name]**
-*Software Engineer | Specializing in Legacy Migration & Data Pipelines*
